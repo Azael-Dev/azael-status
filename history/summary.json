@@ -245,9 +245,9 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 1441,
     "timeDay": 1452,
@@ -259,8 +259,7 @@
       "2026-03-28": 26,
       "2026-03-31": 5,
       "2026-06-18": 131,
-      "2026-11-17": 4,
-      "2026-11-29": 5
+      "2026-11-17": 4
     }
   },
   {
@@ -366,7 +365,7 @@
     "uptime": "88.00%",
     "uptimeDay": "91.68%",
     "uptimeWeek": "97.72%",
-    "uptimeMonth": "58.18%",
+    "uptimeMonth": "58.23%",
     "uptimeYear": "88.00%",
     "time": 248,
     "timeDay": 209,
