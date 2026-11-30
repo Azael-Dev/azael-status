@@ -224,9 +224,9 @@
     "slug": "base-api",
     "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.49%",
     "time": 1496,
     "timeDay": 1457,
@@ -240,8 +240,7 @@
       "2026-04-09": 965,
       "2026-04-08": 1145,
       "2026-06-18": 132,
-      "2026-11-17": 10,
-      "2026-11-30": 10
+      "2026-11-17": 10
     }
   },
   {
@@ -251,12 +250,12 @@
     "slug": "script-license-api",
     "status": "degraded",
     "uptime": "99.96%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.96%",
     "time": 1447,
-    "timeDay": 1481,
+    "timeDay": 1453,
     "timeWeek": 1483,
     "timeMonth": 1655,
     "timeYear": 1447,
@@ -266,7 +265,7 @@
       "2026-03-31": 5,
       "2026-06-18": 131,
       "2026-11-17": 4,
-      "2026-11-30": 1
+      "2026-11-30": 6
     }
   },
   {
@@ -274,17 +273,17 @@
     "url": "https://api.azael.dev/$UPPTIME_BANDB_REPORT_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/ban-report.png",
     "slug": "ban-db-report-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.82%",
-    "uptimeDay": "94.52%",
-    "uptimeWeek": "99.22%",
-    "uptimeMonth": "99.78%",
+    "uptimeDay": "95.16%",
+    "uptimeWeek": "99.31%",
+    "uptimeMonth": "99.80%",
     "uptimeYear": "99.82%",
-    "time": 995,
-    "timeDay": 1379,
-    "timeWeek": 1310,
-    "timeMonth": 1397,
-    "timeYear": 995,
+    "time": 996,
+    "timeDay": 1382,
+    "timeWeek": 1321,
+    "timeMonth": 1400,
+    "timeYear": 996,
     "dailyMinutesDown": {
       "2026-02-04": 20,
       "2026-03-28": 73,
@@ -297,7 +296,7 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 79
+      "2026-11-30": 70
     }
   },
   {
@@ -374,7 +373,7 @@
     "uptime": "88.05%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.72%",
-    "uptimeMonth": "62.62%",
+    "uptimeMonth": "62.63%",
     "uptimeYear": "88.05%",
     "time": 248,
     "timeDay": 75,
