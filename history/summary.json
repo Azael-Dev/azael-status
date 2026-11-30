@@ -5,11 +5,11 @@
     "icon": "https://status.azael.dev/images/icons/server.png",
     "slug": "web-server",
     "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.46%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.90%",
+    "uptimeDay": "98.78%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "99.90%",
     "time": 437,
     "timeDay": 177,
     "timeWeek": 232,
@@ -20,7 +20,7 @@
       "2026-03-31": 67,
       "2026-04-04": 25,
       "2026-05-04": 291,
-      "2026-11-30": 8
+      "2026-11-30": 18
     }
   },
   {
@@ -48,9 +48,9 @@
     "slug": "cfx-store",
     "status": "down",
     "uptime": "98.87%",
-    "uptimeDay": "99.48%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "98.80%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "98.87%",
     "time": 3821,
     "timeDay": 2230,
@@ -71,7 +71,7 @@
       "2026-05-22": 809,
       "2026-05-21": 9,
       "2026-06-18": 138,
-      "2026-11-30": 7
+      "2026-11-30": 17
     }
   },
   {
@@ -98,11 +98,11 @@
     "icon": "https://status.azael.dev/images/icons/ban.png",
     "slug": "cfx-ban-db",
     "status": "down",
-    "uptime": "99.69%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.69%",
+    "uptime": "99.68%",
+    "uptimeDay": "98.84%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "99.68%",
     "time": 2968,
     "timeDay": 1949,
     "timeWeek": 3687,
@@ -117,7 +117,7 @@
       "2026-04-08": 743,
       "2026-05-04": 289,
       "2026-06-18": 133,
-      "2026-11-30": 7
+      "2026-11-30": 17
     }
   },
   {
@@ -162,11 +162,11 @@
     "icon": "https://status.azael.dev/images/icons/database.png",
     "slug": "database",
     "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "99.85%",
+    "uptime": "99.84%",
+    "uptimeDay": "98.86%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.92%",
+    "uptimeYear": "99.84%",
     "time": 1708,
     "timeDay": 948,
     "timeWeek": 1066,
@@ -185,7 +185,7 @@
       "2026-05-04": 294,
       "2026-05-19": 2,
       "2026-11-12": 16,
-      "2026-11-30": 7
+      "2026-11-30": 16
     }
   },
   {
@@ -195,9 +195,9 @@
     "slug": "mailer",
     "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "99.56%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "98.88%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "99.85%",
     "time": 2113,
     "timeDay": 1135,
@@ -214,7 +214,7 @@
       "2026-04-04": 27,
       "2026-05-04": 293,
       "2026-11-12": 16,
-      "2026-11-30": 6
+      "2026-11-30": 16
     }
   },
   {
@@ -224,12 +224,12 @@
     "slug": "base-api",
     "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.49%",
     "time": 1495,
-    "timeDay": 1403,
+    "timeDay": 1355,
     "timeWeek": 1634,
     "timeMonth": 1749,
     "timeYear": 1495,
@@ -240,8 +240,7 @@
       "2026-04-09": 965,
       "2026-04-08": 1145,
       "2026-06-18": 132,
-      "2026-11-17": 10,
-      "2026-11-30": 4
+      "2026-11-17": 10
     }
   },
   {
@@ -251,12 +250,12 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 1445,
-    "timeDay": 1539,
+    "timeDay": 1538,
     "timeWeek": 1472,
     "timeMonth": 1660,
     "timeYear": 1445,
@@ -265,8 +264,7 @@
       "2026-03-28": 26,
       "2026-03-31": 5,
       "2026-06-18": 131,
-      "2026-11-17": 4,
-      "2026-11-30": 4
+      "2026-11-17": 4
     }
   },
   {
@@ -276,9 +274,9 @@
     "slug": "ban-db-report-api",
     "status": "down",
     "uptime": "99.84%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.94%",
+    "uptimeDay": "98.95%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.92%",
     "uptimeYear": "99.84%",
     "time": 987,
     "timeDay": 1257,
@@ -297,7 +295,7 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 5
+      "2026-11-30": 15
     }
   },
   {
@@ -305,23 +303,23 @@
     "url": "https://bandb.azael.dev/api/v1/identifier/$UPPTIME_BANDB_LOOKUP_IDENTIFIER",
     "icon": "https://status.azael.dev/images/icons/ban-lookup.png",
     "slug": "ban-db-lookup-api",
-    "status": "degraded",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "98.99%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.90%",
-    "time": 2208,
-    "timeDay": 2232,
-    "timeWeek": 1817,
-    "timeMonth": 3362,
-    "timeYear": 2208,
+    "time": 2209,
+    "timeDay": 2359,
+    "timeWeek": 1889,
+    "timeMonth": 3350,
+    "timeYear": 2209,
     "dailyMinutesDown": {
       "2026-03-28": 51,
       "2026-03-30": 45,
       "2026-03-31": 75,
       "2026-05-04": 283,
-      "2026-11-30": 5
+      "2026-11-30": 15
     }
   },
   {
@@ -374,7 +372,7 @@
     "uptime": "88.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.72%",
-    "uptimeMonth": "61.77%",
+    "uptimeMonth": "61.79%",
     "uptimeYear": "88.04%",
     "time": 248,
     "timeDay": 75,
