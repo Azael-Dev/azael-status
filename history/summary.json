@@ -224,9 +224,9 @@
     "slug": "base-api",
     "status": "degraded",
     "uptime": "99.49%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.49%",
     "time": 1496,
     "timeDay": 1509,
@@ -241,7 +241,7 @@
       "2026-04-08": 1145,
       "2026-06-18": 132,
       "2026-11-17": 10,
-      "2026-11-30": 2
+      "2026-11-30": 7
     }
   },
   {
@@ -249,24 +249,24 @@
     "url": "https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/license.png",
     "slug": "script-license-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.96%",
-    "time": 1447,
-    "timeDay": 1520,
-    "timeWeek": 1493,
-    "timeMonth": 1658,
-    "timeYear": 1447,
+    "time": 1446,
+    "timeDay": 1462,
+    "timeWeek": 1479,
+    "timeMonth": 1654,
+    "timeYear": 1446,
     "dailyMinutesDown": {
       "2026-03-27": 25,
       "2026-03-28": 26,
       "2026-03-31": 5,
       "2026-06-18": 131,
       "2026-11-17": 4,
-      "2026-11-30": 1
+      "2026-11-30": 5
     }
   },
   {
@@ -276,9 +276,9 @@
     "slug": "ban-db-report-api",
     "status": "degraded",
     "uptime": "99.82%",
-    "uptimeDay": "95.15%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.80%",
+    "uptimeDay": "94.80%",
+    "uptimeWeek": "99.26%",
+    "uptimeMonth": "99.78%",
     "uptimeYear": "99.82%",
     "time": 994,
     "timeDay": 1381,
@@ -297,7 +297,7 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 70
+      "2026-11-30": 75
     }
   },
   {
@@ -374,7 +374,7 @@
     "uptime": "88.05%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.72%",
-    "uptimeMonth": "62.60%",
+    "uptimeMonth": "62.61%",
     "uptimeYear": "88.05%",
     "time": 248,
     "timeDay": 75,
