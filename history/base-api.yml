@@ -1,7 +1,7 @@
 url: https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT
-status: up
+status: degraded
 code: 200
-responseTime: 61
-lastUpdated: 2026-12-01T15:25:15.295Z
+responseTime: 1558
+lastUpdated: 2026-12-01T17:35:41.350Z
 startTime: 2026-01-19T23:54:02.354Z
 generator: Upptime <https://github.com/upptime/upptime>
