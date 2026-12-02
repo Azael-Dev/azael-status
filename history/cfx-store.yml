@@ -1,7 +1,7 @@
 url: https://cfx.azael.dev
-status: up
+status: degraded
 code: 200
-responseTime: 1515
-lastUpdated: 2026-12-02T06:23:11.173Z
+responseTime: 9962
+lastUpdated: 2026-12-02T06:28:06.550Z
 startTime: 2026-01-19T20:56:55.273Z
 generator: Upptime <https://github.com/upptime/upptime>
