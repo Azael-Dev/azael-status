@@ -12,7 +12,7 @@
     "uptimeYear": "99.89%",
     "time": 436,
     "timeDay": 226,
-    "timeWeek": 226,
+    "timeWeek": 222,
     "timeMonth": 261,
     "timeYear": 436,
     "dailyMinutesDown": {
@@ -36,7 +36,7 @@
     "uptimeYear": "100.00%",
     "time": 207,
     "timeDay": 164,
-    "timeWeek": 213,
+    "timeWeek": 211,
     "timeMonth": 189,
     "timeYear": 207,
     "dailyMinutesDown": {}
@@ -46,17 +46,17 @@
     "url": "https://cfx.azael.dev",
     "icon": "https://status.azael.dev/images/icons/store.png",
     "slug": "cfx-store",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.87%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.31%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.30%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "98.87%",
-    "time": 3821,
-    "timeDay": 4829,
-    "timeWeek": 3337,
-    "timeMonth": 3078,
-    "timeYear": 3821,
+    "time": 3824,
+    "timeDay": 4910,
+    "timeWeek": 3422,
+    "timeMonth": 3095,
+    "timeYear": 3824,
     "dailyMinutesDown": {
       "2026-03-28": 88,
       "2026-03-30": 24,
@@ -71,7 +71,8 @@
       "2026-05-22": 809,
       "2026-05-21": 9,
       "2026-06-18": 138,
-      "2026-11-30": 69
+      "2026-11-30": 69,
+      "2026-12-02": 1
     }
   },
   {
@@ -87,7 +88,7 @@
     "uptimeYear": "100.00%",
     "time": 213,
     "timeDay": 170,
-    "timeWeek": 171,
+    "timeWeek": 170,
     "timeMonth": 171,
     "timeYear": 213,
     "dailyMinutesDown": {}
@@ -97,17 +98,17 @@
     "url": "https://bandb.azael.dev",
     "icon": "https://status.azael.dev/images/icons/ban.png",
     "slug": "cfx-ban-db",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "99.36%",
     "uptimeMonth": "99.85%",
     "uptimeYear": "99.68%",
-    "time": 2999,
-    "timeDay": 7536,
-    "timeWeek": 4724,
-    "timeMonth": 2747,
-    "timeYear": 2999,
+    "time": 3004,
+    "timeDay": 7289,
+    "timeWeek": 5029,
+    "timeMonth": 2793,
+    "timeYear": 3004,
     "dailyMinutesDown": {
       "2026-03-28": 64,
       "2026-03-30": 29,
@@ -117,7 +118,8 @@
       "2026-04-08": 743,
       "2026-05-04": 289,
       "2026-06-18": 133,
-      "2026-11-30": 64
+      "2026-11-30": 64,
+      "2026-12-02": 1
     }
   },
   {
@@ -133,7 +135,7 @@
     "uptimeYear": "100.00%",
     "time": 166,
     "timeDay": 195,
-    "timeWeek": 160,
+    "timeWeek": 158,
     "timeMonth": 161,
     "timeYear": 166,
     "dailyMinutesDown": {}
@@ -151,7 +153,7 @@
     "uptimeYear": "100.00%",
     "time": 187,
     "timeDay": 165,
-    "timeWeek": 173,
+    "timeWeek": 168,
     "timeMonth": 157,
     "timeYear": 187,
     "dailyMinutesDown": {}
@@ -169,7 +171,7 @@
     "uptimeYear": "99.83%",
     "time": 1688,
     "timeDay": 1070,
-    "timeWeek": 1000,
+    "timeWeek": 995,
     "timeMonth": 1558,
     "timeYear": 1688,
     "dailyMinutesDown": {
@@ -201,7 +203,7 @@
     "uptimeYear": "99.84%",
     "time": 2085,
     "timeDay": 766,
-    "timeWeek": 925,
+    "timeWeek": 924,
     "timeMonth": 1170,
     "timeYear": 2085,
     "dailyMinutesDown": {
@@ -230,7 +232,7 @@
     "uptimeYear": "99.49%",
     "time": 1498,
     "timeDay": 1916,
-    "timeWeek": 1687,
+    "timeWeek": 1701,
     "timeMonth": 1718,
     "timeYear": 1498,
     "dailyMinutesDown": {
@@ -256,7 +258,7 @@
     "uptimeYear": "99.96%",
     "time": 1451,
     "timeDay": 1744,
-    "timeWeek": 1539,
+    "timeWeek": 1547,
     "timeMonth": 1665,
     "timeYear": 1451,
     "dailyMinutesDown": {
@@ -274,13 +276,13 @@
     "slug": "ban-db-report-api",
     "status": "up",
     "uptime": "99.82%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.27%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.32%",
+    "uptimeMonth": "99.80%",
     "uptimeYear": "99.82%",
     "time": 1002,
     "timeDay": 1245,
-    "timeWeek": 1301,
+    "timeWeek": 1290,
     "timeMonth": 1392,
     "timeYear": 1002,
     "dailyMinutesDown": {
@@ -295,8 +297,7 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 69,
-      "2026-12-02": 5
+      "2026-11-30": 69
     }
   },
   {
@@ -305,14 +306,14 @@
     "icon": "https://status.azael.dev/images/icons/ban-lookup.png",
     "slug": "ban-db-lookup-api",
     "status": "up",
-    "uptime": "99.88%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.88%",
+    "uptime": "99.89%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.34%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.89%",
     "time": 2212,
     "timeDay": 2979,
-    "timeWeek": 2124,
+    "timeWeek": 2187,
     "timeMonth": 3422,
     "timeYear": 2212,
     "dailyMinutesDown": {
@@ -320,8 +321,7 @@
       "2026-03-30": 45,
       "2026-03-31": 75,
       "2026-05-04": 283,
-      "2026-11-30": 67,
-      "2026-12-02": 4
+      "2026-11-30": 67
     }
   },
   {
@@ -337,7 +337,7 @@
     "uptimeYear": "99.99%",
     "time": 137,
     "timeDay": 119,
-    "timeWeek": 128,
+    "timeWeek": 124,
     "timeMonth": 122,
     "timeYear": 137,
     "dailyMinutesDown": {
@@ -357,7 +357,7 @@
     "uptimeYear": "99.99%",
     "time": 144,
     "timeDay": 119,
-    "timeWeek": 128,
+    "timeWeek": 124,
     "timeMonth": 121,
     "timeYear": 144,
     "dailyMinutesDown": {
@@ -371,14 +371,14 @@
     "icon": "https://status.azael.dev/images/icons/cloudflare.png",
     "slug": "cloudflare-status",
     "status": "up",
-    "uptime": "88.11%",
+    "uptime": "88.12%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.72%",
-    "uptimeMonth": "71.16%",
-    "uptimeYear": "88.11%",
+    "uptimeMonth": "71.36%",
+    "uptimeYear": "88.12%",
     "time": 248,
     "timeDay": 207,
-    "timeWeek": 166,
+    "timeWeek": 165,
     "timeMonth": 152,
     "timeYear": 248,
     "dailyMinutesDown": {
