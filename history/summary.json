@@ -47,11 +47,11 @@
     "icon": "https://status.azael.dev/images/icons/store.png",
     "slug": "cfx-store",
     "status": "up",
-    "uptime": "98.86%",
-    "uptimeDay": "99.48%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.82%",
-    "uptimeYear": "98.86%",
+    "uptime": "98.87%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.31%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "98.87%",
     "time": 3825,
     "timeDay": 4780,
     "timeWeek": 3467,
@@ -71,8 +71,7 @@
       "2026-05-22": 809,
       "2026-05-21": 9,
       "2026-06-18": 138,
-      "2026-11-30": 69,
-      "2026-12-02": 7
+      "2026-11-30": 69
     }
   },
   {
@@ -100,9 +99,9 @@
     "slug": "cfx-ban-db",
     "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "99.68%",
     "time": 3001,
     "timeDay": 5607,
@@ -118,8 +117,7 @@
       "2026-04-08": 743,
       "2026-05-04": 289,
       "2026-06-18": 133,
-      "2026-11-30": 64,
-      "2026-12-02": 6
+      "2026-11-30": 64
     }
   },
   {
@@ -163,17 +161,17 @@
     "url": "https://api.azael.dev/$UPPTIME_DATABASE_HEALTH_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/database.png",
     "slug": "database",
-    "status": "down",
+    "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "99.08%",
-    "uptimeWeek": "99.17%",
+    "uptimeDay": "99.01%",
+    "uptimeWeek": "99.16%",
     "uptimeMonth": "99.77%",
     "uptimeYear": "99.83%",
-    "time": 1688,
-    "timeDay": 1173,
-    "timeWeek": 1031,
-    "timeMonth": 1559,
-    "timeYear": 1688,
+    "time": 1687,
+    "timeDay": 1187,
+    "timeWeek": 1038,
+    "timeMonth": 1558,
+    "timeYear": 1687,
     "dailyMinutesDown": {
       "2026-02-04": 21,
       "2026-03-28": 113,
@@ -188,7 +186,7 @@
       "2026-05-19": 2,
       "2026-11-12": 16,
       "2026-11-30": 70,
-      "2026-12-02": 13
+      "2026-12-02": 14
     }
   },
   {
@@ -196,17 +194,17 @@
     "url": "https://api.azael.dev/$UPPTIME_MAILER_HEALTH_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/email.png",
     "slug": "mailer",
-    "status": "down",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.30%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.29%",
     "uptimeMonth": "99.80%",
     "uptimeYear": "99.84%",
-    "time": 2082,
-    "timeDay": 854,
-    "timeWeek": 940,
-    "timeMonth": 1170,
-    "timeYear": 2082,
+    "time": 2081,
+    "timeDay": 894,
+    "timeWeek": 951,
+    "timeMonth": 1172,
+    "timeYear": 2081,
     "dailyMinutesDown": {
       "2026-02-04": 20,
       "2026-03-27": 20,
@@ -218,7 +216,7 @@
       "2026-05-04": 293,
       "2026-11-12": 16,
       "2026-11-30": 70,
-      "2026-12-02": 1
+      "2026-12-02": 2
     }
   },
   {
@@ -228,9 +226,9 @@
     "slug": "base-api",
     "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.49%",
     "time": 1502,
     "timeDay": 2155,
@@ -244,8 +242,7 @@
       "2026-04-09": 965,
       "2026-04-08": 1145,
       "2026-06-18": 132,
-      "2026-11-17": 10,
-      "2026-12-02": 4
+      "2026-11-17": 10
     }
   },
   {
@@ -255,9 +252,9 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 1471,
     "timeDay": 2837,
@@ -269,8 +266,7 @@
       "2026-03-28": 26,
       "2026-03-31": 5,
       "2026-06-18": 131,
-      "2026-11-17": 4,
-      "2026-12-02": 3
+      "2026-11-17": 4
     }
   },
   {
@@ -278,16 +274,16 @@
     "url": "https://api.azael.dev/$UPPTIME_BANDB_REPORT_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/ban-report.png",
     "slug": "ban-db-report-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.82%",
-    "uptimeDay": "99.09%",
-    "uptimeWeek": "99.19%",
+    "uptimeDay": "99.03%",
+    "uptimeWeek": "99.18%",
     "uptimeMonth": "99.77%",
     "uptimeYear": "99.82%",
     "time": 1009,
-    "timeDay": 1510,
-    "timeWeek": 1356,
-    "timeMonth": 1410,
+    "timeDay": 1486,
+    "timeWeek": 1352,
+    "timeMonth": 1408,
     "timeYear": 1009,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -302,7 +298,7 @@
       "2026-11-12": 16,
       "2026-11-17": 4,
       "2026-11-30": 69,
-      "2026-12-02": 13
+      "2026-12-02": 14
     }
   },
   {
