@@ -1,7 +1,7 @@
 url: https://bandb.azael.dev/api/v1/identifier/$UPPTIME_BANDB_LOOKUP_IDENTIFIER
 status: up
 code: 200
-responseTime: 1351
-lastUpdated: 2026-12-04T11:26:12.521Z
+responseTime: 864
+lastUpdated: 2026-12-05T04:04:19.678Z
 startTime: 2026-01-20T03:30:54.316Z
 generator: Upptime <https://github.com/upptime/upptime>
