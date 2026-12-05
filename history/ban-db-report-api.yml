@@ -1,7 +1,7 @@
 url: https://api.azael.dev/$UPPTIME_BANDB_REPORT_API_ENDPOINT
-status: degraded
+status: up
 code: 200
-responseTime: 2016
-lastUpdated: 2026-12-05T05:50:50.504Z
+responseTime: 1114
+lastUpdated: 2026-12-05T05:55:22.641Z
 startTime: 2026-01-20T03:30:51.848Z
 generator: Upptime <https://github.com/upptime/upptime>
