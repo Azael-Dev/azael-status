@@ -222,17 +222,17 @@
     "url": "https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.50%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.50%",
-    "time": 1500,
-    "timeDay": 1041,
-    "timeWeek": 1507,
-    "timeMonth": 1685,
-    "timeYear": 1500,
+    "time": 1501,
+    "timeDay": 1154,
+    "timeWeek": 1512,
+    "timeMonth": 1686,
+    "timeYear": 1501,
     "dailyMinutesDown": {
       "2026-03-27": 19,
       "2026-03-28": 27,
@@ -240,7 +240,8 @@
       "2026-04-09": 965,
       "2026-04-08": 1145,
       "2026-06-18": 132,
-      "2026-11-17": 10
+      "2026-11-17": 10,
+      "2026-12-05": 1
     }
   },
   {
@@ -250,22 +251,21 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 1492,
     "timeDay": 1227,
     "timeWeek": 1946,
-    "timeMonth": 1766,
+    "timeMonth": 1769,
     "timeYear": 1492,
     "dailyMinutesDown": {
       "2026-03-27": 25,
       "2026-03-28": 26,
       "2026-03-31": 5,
       "2026-06-18": 131,
-      "2026-11-17": 4,
-      "2026-12-05": 5
+      "2026-11-17": 4
     }
   },
   {
@@ -281,7 +281,7 @@
     "uptimeYear": "99.83%",
     "time": 1018,
     "timeDay": 1227,
-    "timeWeek": 1424,
+    "timeWeek": 1416,
     "timeMonth": 1413,
     "timeYear": 1018,
     "dailyMinutesDown": {
@@ -372,12 +372,12 @@
     "status": "up",
     "uptime": "88.23%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.81%",
-    "uptimeMonth": "81.31%",
+    "uptimeWeek": "99.23%",
+    "uptimeMonth": "81.46%",
     "uptimeYear": "88.23%",
     "time": 247,
     "timeDay": 174,
-    "timeWeek": 171,
+    "timeWeek": 189,
     "timeMonth": 158,
     "timeYear": 247,
     "dailyMinutesDown": {
