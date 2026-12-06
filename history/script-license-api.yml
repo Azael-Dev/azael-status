@@ -1,7 +1,7 @@
 url: https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT
-status: degraded
+status: up
 code: 200
-responseTime: 1546
-lastUpdated: 2026-12-06T10:51:11.385Z
+responseTime: 832
+lastUpdated: 2026-12-06T10:55:25.670Z
 startTime: 2026-01-20T02:31:19.621Z
 generator: Upptime <https://github.com/upptime/upptime>
