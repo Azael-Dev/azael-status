@@ -170,7 +170,7 @@
     "time": 1698,
     "timeDay": 850,
     "timeWeek": 1840,
-    "timeMonth": 1385,
+    "timeMonth": 1374,
     "timeYear": 1698,
     "dailyMinutesDown": {
       "2026-02-04": 21,
@@ -248,17 +248,17 @@
     "url": "https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/license.png",
     "slug": "script-license-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.96%",
-    "time": 1490,
-    "timeDay": 1451,
-    "timeWeek": 2056,
-    "timeMonth": 1735,
-    "timeYear": 1490,
+    "time": 1489,
+    "timeDay": 1404,
+    "timeWeek": 2036,
+    "timeMonth": 1732,
+    "timeYear": 1489,
     "dailyMinutesDown": {
       "2026-03-27": 25,
       "2026-03-28": 26,
@@ -266,7 +266,7 @@
       "2026-06-18": 131,
       "2026-11-17": 4,
       "2026-12-06": 5,
-      "2026-12-08": 1
+      "2026-12-08": 5
     }
   },
   {
@@ -374,7 +374,7 @@
     "uptime": "88.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "92.29%",
+    "uptimeMonth": "92.30%",
     "uptimeYear": "88.35%",
     "time": 246,
     "timeDay": 178,
