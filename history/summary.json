@@ -55,7 +55,7 @@
     "time": 3854,
     "timeDay": 1111,
     "timeWeek": 5386,
-    "timeMonth": 3390,
+    "timeMonth": 3404,
     "timeYear": 3854,
     "dailyMinutesDown": {
       "2026-03-28": 88,
@@ -256,7 +256,7 @@
     "uptimeYear": "99.96%",
     "time": 1490,
     "timeDay": 1217,
-    "timeWeek": 2065,
+    "timeWeek": 2096,
     "timeMonth": 1742,
     "timeYear": 1490,
     "dailyMinutesDown": {
@@ -273,17 +273,17 @@
     "url": "https://api.azael.dev/$UPPTIME_BANDB_REPORT_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/ban-report.png",
     "slug": "ban-db-report-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.83%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.80%",
     "uptimeYear": "99.83%",
-    "time": 1029,
-    "timeDay": 1623,
-    "timeWeek": 1474,
-    "timeMonth": 1420,
-    "timeYear": 1029,
+    "time": 1030,
+    "timeDay": 1687,
+    "timeWeek": 1485,
+    "timeMonth": 1422,
+    "timeYear": 1030,
     "dailyMinutesDown": {
       "2026-02-04": 20,
       "2026-03-28": 73,
@@ -296,7 +296,8 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 69
+      "2026-11-30": 69,
+      "2026-12-08": 1
     }
   },
   {
@@ -373,7 +374,7 @@
     "uptime": "88.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.64%",
+    "uptimeMonth": "91.77%",
     "uptimeYear": "88.35%",
     "time": 246,
     "timeDay": 178,
