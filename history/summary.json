@@ -53,7 +53,7 @@
     "uptimeMonth": "99.84%",
     "uptimeYear": "98.89%",
     "time": 3845,
-    "timeDay": 2184,
+    "timeDay": 1900,
     "timeWeek": 1809,
     "timeMonth": 3380,
     "timeYear": 3845,
@@ -222,16 +222,16 @@
     "url": "https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.51%",
     "time": 1502,
-    "timeDay": 1429,
-    "timeWeek": 1441,
-    "timeMonth": 1604,
+    "timeDay": 1372,
+    "timeWeek": 1438,
+    "timeMonth": 1603,
     "timeYear": 1502,
     "dailyMinutesDown": {
       "2026-03-27": 19,
@@ -241,7 +241,7 @@
       "2026-04-08": 1145,
       "2026-06-18": 132,
       "2026-11-17": 10,
-      "2026-12-09": 2
+      "2026-12-09": 4
     }
   },
   {
@@ -249,16 +249,16 @@
     "url": "https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/license.png",
     "slug": "script-license-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.96%",
     "time": 1491,
-    "timeDay": 1592,
-    "timeWeek": 1412,
-    "timeMonth": 1738,
+    "timeDay": 1574,
+    "timeWeek": 1410,
+    "timeMonth": 1737,
     "timeYear": 1491,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -267,7 +267,7 @@
       "2026-06-18": 131,
       "2026-11-17": 4,
       "2026-12-06": 5,
-      "2026-12-09": 1
+      "2026-12-09": 4
     }
   },
   {
@@ -275,16 +275,16 @@
     "url": "https://api.azael.dev/$UPPTIME_BANDB_REPORT_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/ban-report.png",
     "slug": "ban-db-report-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.80%",
+    "uptimeDay": "99.77%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.79%",
     "uptimeYear": "99.83%",
     "time": 1039,
-    "timeDay": 1457,
-    "timeWeek": 1401,
-    "timeMonth": 1423,
+    "timeDay": 1443,
+    "timeWeek": 1398,
+    "timeMonth": 1422,
     "timeYear": 1039,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -299,7 +299,7 @@
       "2026-11-12": 16,
       "2026-11-17": 4,
       "2026-11-30": 69,
-      "2026-12-09": 1
+      "2026-12-09": 3
     }
   },
   {
@@ -376,7 +376,7 @@
     "uptime": "88.39%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.52%",
+    "uptimeMonth": "95.53%",
     "uptimeYear": "88.39%",
     "time": 246,
     "timeDay": 40,
