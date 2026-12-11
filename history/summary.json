@@ -55,7 +55,7 @@
     "time": 3839,
     "timeDay": 969,
     "timeWeek": 1777,
-    "timeMonth": 3391,
+    "timeMonth": 3390,
     "timeYear": 3839,
     "dailyMinutesDown": {
       "2026-03-28": 88,
@@ -170,7 +170,7 @@
     "time": 1694,
     "timeDay": 1233,
     "timeWeek": 928,
-    "timeMonth": 1297,
+    "timeMonth": 1287,
     "timeYear": 1694,
     "dailyMinutesDown": {
       "2026-02-04": 21,
@@ -250,13 +250,13 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.96%",
     "time": 1493,
     "timeDay": 1900,
-    "timeWeek": 1478,
+    "timeWeek": 1485,
     "timeMonth": 1738,
     "timeYear": 1493,
     "dailyMinutesDown": {
@@ -265,8 +265,7 @@
       "2026-03-31": 5,
       "2026-06-18": 131,
       "2026-11-17": 4,
-      "2026-12-06": 5,
-      "2026-12-11": 5
+      "2026-12-06": 5
     }
   },
   {
@@ -276,9 +275,9 @@
     "slug": "ban-db-report-api",
     "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.80%",
     "uptimeYear": "99.83%",
     "time": 1047,
     "timeDay": 1701,
@@ -297,8 +296,7 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 69,
-      "2026-12-11": 4
+      "2026-11-30": 69
     }
   },
   {
