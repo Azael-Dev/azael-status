@@ -1,7 +1,7 @@
 url: https://api.azael.dev/$UPPTIME_MAILER_HEALTH_ENDPOINT
-status: down
-code: 523
-responseTime: 2553
-lastUpdated: 2026-12-13T09:01:38.412Z
+status: up
+code: 200
+responseTime: 1856
+lastUpdated: 2026-12-13T09:07:34.630Z
 startTime: 2026-01-19T23:53:59.974Z
 generator: Upptime <https://github.com/upptime/upptime>
