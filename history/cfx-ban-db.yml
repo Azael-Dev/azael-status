@@ -1,7 +1,7 @@
 url: https://bandb.azael.dev
-status: up
-code: 200
-responseTime: 926
-lastUpdated: 2026-12-12T12:10:00.683Z
+status: degraded
+code: 523
+responseTime: 3329
+lastUpdated: 2026-12-13T09:00:57.598Z
 startTime: 2026-01-19T20:56:56.983Z
 generator: Upptime <https://github.com/upptime/upptime>
