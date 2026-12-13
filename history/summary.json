@@ -28,19 +28,19 @@
     "url": "https://portal.azael.dev",
     "icon": "https://status.azael.dev/images/icons/portal.png",
     "slug": "portal",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "99.69%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 222,
-    "timeDay": 2782,
-    "timeWeek": 1024,
-    "timeMonth": 415,
-    "timeYear": 222,
+    "time": 231,
+    "timeDay": 3118,
+    "timeWeek": 1334,
+    "timeMonth": 527,
+    "timeYear": 231,
     "dailyMinutesDown": {
-      "2026-12-13": 4
+      "2026-12-13": 1
     }
   },
   {
