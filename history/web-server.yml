@@ -1,7 +1,7 @@
 url: $BETTERSTACK_API_WEB_SERVER_URL
-status: up
+status: down
 code: 200
-responseTime: 217
-lastUpdated: 2026-12-12T12:09:57.927Z
+responseTime: 289
+lastUpdated: 2026-12-13T09:03:47.789Z
 startTime: 2026-01-27T12:15:13.369Z
 generator: Upptime <https://github.com/upptime/upptime>
