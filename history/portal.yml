@@ -1,7 +1,7 @@
 url: https://portal.azael.dev
-status: up
+status: degraded
 code: 200
-responseTime: 109
-lastUpdated: 2026-12-13T21:40:16.955Z
+responseTime: 4125
+lastUpdated: 2026-12-13T22:05:56.720Z
 startTime: 2026-01-16T18:59:49.671Z
 generator: Upptime <https://github.com/upptime/upptime>
