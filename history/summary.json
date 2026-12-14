@@ -222,17 +222,17 @@
     "url": "https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.51%",
-    "time": 1496,
-    "timeDay": 1378,
-    "timeWeek": 1357,
-    "timeMonth": 1552,
-    "timeYear": 1496,
+    "time": 1495,
+    "timeDay": 1220,
+    "timeWeek": 1336,
+    "timeMonth": 1548,
+    "timeYear": 1495,
     "dailyMinutesDown": {
       "2026-03-27": 19,
       "2026-03-28": 27,
@@ -241,7 +241,7 @@
       "2026-04-08": 1145,
       "2026-06-18": 132,
       "2026-11-17": 10,
-      "2026-12-14": 1
+      "2026-12-14": 4
     }
   },
   {
@@ -249,16 +249,16 @@
     "url": "https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/license.png",
     "slug": "script-license-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.56%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "99.34%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.96%",
     "time": 1488,
-    "timeDay": 1444,
-    "timeWeek": 1453,
-    "timeMonth": 1669,
+    "timeDay": 1366,
+    "timeWeek": 1441,
+    "timeMonth": 1666,
     "timeYear": 1488,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -267,7 +267,7 @@
       "2026-06-18": 131,
       "2026-11-17": 4,
       "2026-12-06": 5,
-      "2026-12-14": 6
+      "2026-12-14": 9
     }
   },
   {
@@ -277,13 +277,13 @@
     "slug": "ban-db-report-api",
     "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.82%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.83%",
     "uptimeYear": "99.83%",
     "time": 1050,
     "timeDay": 1198,
-    "timeWeek": 1386,
+    "timeWeek": 1376,
     "timeMonth": 1370,
     "timeYear": 1050,
     "dailyMinutesDown": {
@@ -298,8 +298,7 @@
       "2026-06-18": 130,
       "2026-11-12": 16,
       "2026-11-17": 4,
-      "2026-11-30": 69,
-      "2026-12-14": 5
+      "2026-11-30": 69
     }
   },
   {
