@@ -13,7 +13,7 @@
     "time": 429,
     "timeDay": 200,
     "timeWeek": 254,
-    "timeMonth": 260,
+    "timeMonth": 261,
     "timeYear": 429,
     "dailyMinutesDown": {
       "2026-03-28": 21,
@@ -37,7 +37,7 @@
     "time": 230,
     "timeDay": 148,
     "timeWeek": 1139,
-    "timeMonth": 502,
+    "timeMonth": 509,
     "timeYear": 230,
     "dailyMinutesDown": {}
   },
@@ -55,7 +55,7 @@
     "time": 3835,
     "timeDay": 1461,
     "timeWeek": 3604,
-    "timeMonth": 3497,
+    "timeMonth": 3518,
     "timeYear": 3835,
     "dailyMinutesDown": {
       "2026-03-28": 88,
@@ -88,7 +88,7 @@
     "time": 208,
     "timeDay": 126,
     "timeWeek": 132,
-    "timeMonth": 154,
+    "timeMonth": 152,
     "timeYear": 208,
     "dailyMinutesDown": {}
   },
@@ -106,7 +106,7 @@
     "time": 2965,
     "timeDay": 932,
     "timeWeek": 1088,
-    "timeMonth": 2937,
+    "timeMonth": 2976,
     "timeYear": 2965,
     "dailyMinutesDown": {
       "2026-03-28": 64,
@@ -152,7 +152,7 @@
     "time": 184,
     "timeDay": 102,
     "timeWeek": 142,
-    "timeMonth": 141,
+    "timeMonth": 139,
     "timeYear": 184,
     "dailyMinutesDown": {}
   },
@@ -170,7 +170,7 @@
     "time": 1686,
     "timeDay": 1449,
     "timeWeek": 1169,
-    "timeMonth": 1272,
+    "timeMonth": 1276,
     "timeYear": 1686,
     "dailyMinutesDown": {
       "2026-02-04": 21,
@@ -202,7 +202,7 @@
     "time": 2049,
     "timeDay": 1493,
     "timeWeek": 1294,
-    "timeMonth": 1216,
+    "timeMonth": 1211,
     "timeYear": 2049,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -231,7 +231,7 @@
     "time": 1491,
     "timeDay": 1445,
     "timeWeek": 1187,
-    "timeMonth": 1484,
+    "timeMonth": 1487,
     "timeYear": 1491,
     "dailyMinutesDown": {
       "2026-03-27": 19,
@@ -257,7 +257,7 @@
     "time": 1482,
     "timeDay": 845,
     "timeWeek": 1087,
-    "timeMonth": 1585,
+    "timeMonth": 1588,
     "timeYear": 1482,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -282,7 +282,7 @@
     "time": 1049,
     "timeDay": 852,
     "timeWeek": 1069,
-    "timeMonth": 1369,
+    "timeMonth": 1371,
     "timeYear": 1049,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -313,7 +313,7 @@
     "time": 2215,
     "timeDay": 1394,
     "timeWeek": 1318,
-    "timeMonth": 2122,
+    "timeMonth": 2134,
     "timeYear": 2215,
     "dailyMinutesDown": {
       "2026-03-28": 51,
@@ -330,18 +330,17 @@
     "slug": "bot-server",
     "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.36%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 136,
     "timeDay": 117,
     "timeWeek": 117,
-    "timeMonth": 118,
+    "timeMonth": 117,
     "timeYear": 136,
     "dailyMinutesDown": {
-      "2026-06-23": 31,
-      "2026-12-19": 9
+      "2026-06-23": 31
     }
   },
   {
@@ -379,7 +378,7 @@
     "time": 244,
     "timeDay": 74,
     "timeWeek": 188,
-    "timeMonth": 171,
+    "timeMonth": 170,
     "timeYear": 244,
     "dailyMinutesDown": {
       "2026-02-04": 54,
