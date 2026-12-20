@@ -12,7 +12,7 @@
     "uptimeYear": "99.90%",
     "time": 429,
     "timeDay": 352,
-    "timeWeek": 267,
+    "timeWeek": 274,
     "timeMonth": 266,
     "timeYear": 429,
     "dailyMinutesDown": {
@@ -36,7 +36,7 @@
     "uptimeYear": "100.00%",
     "time": 230,
     "timeDay": 210,
-    "timeWeek": 1149,
+    "timeWeek": 1243,
     "timeMonth": 513,
     "timeYear": 230,
     "dailyMinutesDown": {}
@@ -54,7 +54,7 @@
     "uptimeYear": "98.93%",
     "time": 3832,
     "timeDay": 1476,
-    "timeWeek": 3630,
+    "timeWeek": 4319,
     "timeMonth": 3517,
     "timeYear": 3832,
     "dailyMinutesDown": {
@@ -87,7 +87,7 @@
     "uptimeYear": "100.00%",
     "time": 208,
     "timeDay": 102,
-    "timeWeek": 128,
+    "timeWeek": 132,
     "timeMonth": 152,
     "timeYear": 208,
     "dailyMinutesDown": {}
@@ -105,7 +105,7 @@
     "uptimeYear": "99.69%",
     "time": 2962,
     "timeDay": 903,
-    "timeWeek": 1086,
+    "timeWeek": 836,
     "timeMonth": 2975,
     "timeYear": 2962,
     "dailyMinutesDown": {
@@ -133,7 +133,7 @@
     "uptimeYear": "100.00%",
     "time": 166,
     "timeDay": 140,
-    "timeWeek": 179,
+    "timeWeek": 193,
     "timeMonth": 159,
     "timeYear": 166,
     "dailyMinutesDown": {}
@@ -151,7 +151,7 @@
     "uptimeYear": "100.00%",
     "time": 184,
     "timeDay": 117,
-    "timeWeek": 149,
+    "timeWeek": 157,
     "timeMonth": 140,
     "timeYear": 184,
     "dailyMinutesDown": {}
@@ -169,7 +169,7 @@
     "uptimeYear": "99.84%",
     "time": 1686,
     "timeDay": 1443,
-    "timeWeek": 1256,
+    "timeWeek": 1137,
     "timeMonth": 1277,
     "timeYear": 1686,
     "dailyMinutesDown": {
@@ -201,7 +201,7 @@
     "uptimeYear": "99.84%",
     "time": 2049,
     "timeDay": 1482,
-    "timeWeek": 1435,
+    "timeWeek": 1259,
     "timeMonth": 1210,
     "timeYear": 2049,
     "dailyMinutesDown": {
@@ -222,16 +222,16 @@
     "url": "https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.52%",
     "time": 1490,
-    "timeDay": 297,
-    "timeWeek": 1143,
-    "timeMonth": 1484,
+    "timeDay": 1190,
+    "timeWeek": 1209,
+    "timeMonth": 1488,
     "timeYear": 1490,
     "dailyMinutesDown": {
       "2026-03-27": 19,
@@ -240,7 +240,8 @@
       "2026-04-09": 965,
       "2026-04-08": 1145,
       "2026-06-18": 132,
-      "2026-11-17": 10
+      "2026-11-17": 10,
+      "2026-12-20": 1
     }
   },
   {
@@ -256,8 +257,8 @@
     "uptimeYear": "99.96%",
     "time": 1482,
     "timeDay": 842,
-    "timeWeek": 1054,
-    "timeMonth": 1588,
+    "timeWeek": 1098,
+    "timeMonth": 1593,
     "timeYear": 1482,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -281,8 +282,8 @@
     "uptimeYear": "99.83%",
     "time": 1048,
     "timeDay": 317,
-    "timeWeek": 1044,
-    "timeMonth": 1370,
+    "timeWeek": 1049,
+    "timeMonth": 1371,
     "timeYear": 1048,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -312,7 +313,7 @@
     "uptimeYear": "99.89%",
     "time": 2213,
     "timeDay": 1372,
-    "timeWeek": 1319,
+    "timeWeek": 1312,
     "timeMonth": 2133,
     "timeYear": 2213,
     "dailyMinutesDown": {
@@ -336,7 +337,7 @@
     "uptimeYear": "99.99%",
     "time": 136,
     "timeDay": 119,
-    "timeWeek": 120,
+    "timeWeek": 125,
     "timeMonth": 118,
     "timeYear": 136,
     "dailyMinutesDown": {
@@ -356,7 +357,7 @@
     "uptimeYear": "99.99%",
     "time": 143,
     "timeDay": 117,
-    "timeWeek": 117,
+    "timeWeek": 122,
     "timeMonth": 118,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -370,14 +371,14 @@
     "icon": "https://status.azael.dev/images/icons/cloudflare.png",
     "slug": "cloudflare-status",
     "status": "up",
-    "uptime": "88.76%",
+    "uptime": "88.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.48%",
-    "uptimeYear": "88.76%",
+    "uptimeYear": "88.78%",
     "time": 244,
     "timeDay": 208,
-    "timeWeek": 207,
+    "timeWeek": 221,
     "timeMonth": 173,
     "timeYear": 244,
     "dailyMinutesDown": {
