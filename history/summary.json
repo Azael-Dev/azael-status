@@ -170,7 +170,7 @@
     "time": 1685,
     "timeDay": 740,
     "timeWeek": 1098,
-    "timeMonth": 1277,
+    "timeMonth": 1244,
     "timeYear": 1685,
     "dailyMinutesDown": {
       "2026-02-04": 21,
@@ -231,7 +231,7 @@
     "time": 1489,
     "timeDay": 1217,
     "timeWeek": 1146,
-    "timeMonth": 1487,
+    "timeMonth": 1490,
     "timeYear": 1489,
     "dailyMinutesDown": {
       "2026-03-27": 19,
@@ -248,24 +248,25 @@
     "url": "https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/license.png",
     "slug": "script-license-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
-    "time": 1481,
-    "timeDay": 715,
-    "timeWeek": 1077,
-    "timeMonth": 1595,
-    "timeYear": 1481,
+    "time": 1482,
+    "timeDay": 1737,
+    "timeWeek": 1165,
+    "timeMonth": 1597,
+    "timeYear": 1482,
     "dailyMinutesDown": {
       "2026-03-27": 25,
       "2026-03-28": 26,
       "2026-03-31": 5,
       "2026-06-18": 131,
       "2026-11-17": 4,
-      "2026-12-06": 5
+      "2026-12-06": 5,
+      "2026-12-21": 1
     }
   },
   {
@@ -313,7 +314,7 @@
     "time": 2211,
     "timeDay": 739,
     "timeWeek": 1241,
-    "timeMonth": 2133,
+    "timeMonth": 2085,
     "timeYear": 2211,
     "dailyMinutesDown": {
       "2026-03-28": 51,
