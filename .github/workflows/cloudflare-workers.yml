@@ -46,10 +46,14 @@ jobs:
           CLOUDFLARE_STATUS=$(jq -r '.[] | select(.slug == "cloudflare-status") | .status' "$SUMMARY_FILE")
           WEB_SERVER_STATUS=$(jq -r '.[] | select(.slug == "web-server") | .status' "$SUMMARY_FILE")
           CFX_STORE_STATUS=$(jq -r '.[] | select(.slug == "cfx-store") | .status' "$SUMMARY_FILE")
+          DATABASE_STATUS=$(jq -r '.[] | select(.slug == "database") | .status' "$SUMMARY_FILE")
+          BANDB_LOOKUP_STATUS=$(jq -r '.[] | select(.slug == "ban-db-lookup-api") | .status' "$SUMMARY_FILE")
 
           echo "Cloudflare Status: $CLOUDFLARE_STATUS"
           echo "Web Server Status: $WEB_SERVER_STATUS"
           echo "CFX Store Status: $CFX_STORE_STATUS"
+          echo "Database Status: $DATABASE_STATUS"
+          echo "BanDB Lookup API Status: $BANDB_LOOKUP_STATUS"
 
           # Cloudflare status must be up before managing Workers
           if [ "$CLOUDFLARE_STATUS" != "up" ]; then
@@ -64,6 +68,14 @@ jobs:
 
           # Enable Workers if web-server or cfx-store is not up
           if [ "$WEB_SERVER_STATUS" != "up" ] || [ "$CFX_STORE_STATUS" != "up" ]; then
+            SHOULD_ENABLE="true"
+          fi
+
+          # Enable Workers if both the database and the BanDB Lookup API are down.
+          # While enabled, the Worker answers the database check with 503, so "database" stays down
+          # even after it recovers. BanDB Lookup also needs the database, but it is on a domain the
+          # Worker does not handle, so it shows when the database is back and Workers can be disabled.
+          if [ "$DATABASE_STATUS" == "down" ] && [ "$BANDB_LOOKUP_STATUS" == "down" ]; then
             SHOULD_ENABLE="true"
           fi
 
