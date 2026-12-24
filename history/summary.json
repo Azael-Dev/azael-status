@@ -13,7 +13,7 @@
     "time": 428,
     "timeDay": 263,
     "timeWeek": 251,
-    "timeMonth": 261,
+    "timeMonth": 260,
     "timeYear": 428,
     "dailyMinutesDown": {
       "2026-03-28": 21,
@@ -37,7 +37,7 @@
     "time": 229,
     "timeDay": 110,
     "timeWeek": 170,
-    "timeMonth": 502,
+    "timeMonth": 511,
     "timeYear": 229,
     "dailyMinutesDown": {}
   },
@@ -46,16 +46,16 @@
     "url": "https://cfx.azael.dev",
     "icon": "https://status.azael.dev/images/icons/store.png",
     "slug": "cfx-store",
-    "status": "up",
+    "status": "down",
     "uptime": "98.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "98.94%",
     "time": 3821,
     "timeDay": 1354,
     "timeWeek": 1296,
-    "timeMonth": 3529,
+    "timeMonth": 3551,
     "timeYear": 3821,
     "dailyMinutesDown": {
       "2026-03-28": 88,
@@ -71,7 +71,8 @@
       "2026-05-22": 809,
       "2026-05-21": 9,
       "2026-06-18": 138,
-      "2026-11-30": 69
+      "2026-11-30": 69,
+      "2026-12-24": 1
     }
   },
   {
@@ -88,7 +89,7 @@
     "time": 207,
     "timeDay": 147,
     "timeWeek": 150,
-    "timeMonth": 147,
+    "timeMonth": 146,
     "timeYear": 207,
     "dailyMinutesDown": {}
   },
@@ -106,7 +107,7 @@
     "time": 2949,
     "timeDay": 851,
     "timeWeek": 868,
-    "timeMonth": 2909,
+    "timeMonth": 2948,
     "timeYear": 2949,
     "dailyMinutesDown": {
       "2026-03-28": 64,
@@ -134,7 +135,7 @@
     "time": 165,
     "timeDay": 86,
     "timeWeek": 166,
-    "timeMonth": 154,
+    "timeMonth": 153,
     "timeYear": 165,
     "dailyMinutesDown": {}
   },
@@ -170,7 +171,7 @@
     "time": 1681,
     "timeDay": 977,
     "timeWeek": 1120,
-    "timeMonth": 1272,
+    "timeMonth": 1270,
     "timeYear": 1681,
     "dailyMinutesDown": {
       "2026-02-04": 21,
@@ -204,7 +205,7 @@
     "time": 2043,
     "timeDay": 1006,
     "timeWeek": 1262,
-    "timeMonth": 1074,
+    "timeMonth": 1067,
     "timeYear": 2043,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -233,7 +234,7 @@
     "time": 1486,
     "timeDay": 806,
     "timeWeek": 1046,
-    "timeMonth": 1497,
+    "timeMonth": 1503,
     "timeYear": 1486,
     "dailyMinutesDown": {
       "2026-03-27": 19,
@@ -259,7 +260,7 @@
     "time": 1476,
     "timeDay": 371,
     "timeWeek": 729,
-    "timeMonth": 1594,
+    "timeMonth": 1600,
     "timeYear": 1476,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -285,7 +286,7 @@
     "time": 1047,
     "timeDay": 788,
     "timeWeek": 682,
-    "timeMonth": 1340,
+    "timeMonth": 1341,
     "timeYear": 1047,
     "dailyMinutesDown": {
       "2026-02-04": 20,
@@ -318,7 +319,7 @@
     "time": 2201,
     "timeDay": 1158,
     "timeWeek": 1165,
-    "timeMonth": 2025,
+    "timeMonth": 2039,
     "timeYear": 2201,
     "dailyMinutesDown": {
       "2026-03-28": 51,
@@ -377,15 +378,15 @@
     "icon": "https://status.azael.dev/images/icons/cloudflare.png",
     "slug": "cloudflare-status",
     "status": "up",
-    "uptime": "88.90%",
+    "uptime": "88.91%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.48%",
-    "uptimeYear": "88.90%",
+    "uptimeYear": "88.91%",
     "time": 244,
     "timeDay": 206,
     "timeWeek": 156,
-    "timeMonth": 166,
+    "timeMonth": 167,
     "timeYear": 244,
     "dailyMinutesDown": {
       "2026-02-04": 54,
