@@ -250,17 +250,17 @@
     "url": "https://api.azael.dev/$UPPTIME_SCRIPT_LICENSE_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/license.png",
     "slug": "script-license-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "87.53%",
-    "uptimeWeek": "98.22%",
-    "uptimeMonth": "99.58%",
+    "uptimeDay": "87.26%",
+    "uptimeWeek": "98.18%",
+    "uptimeMonth": "99.57%",
     "uptimeYear": "99.92%",
-    "time": 1476,
-    "timeDay": 744,
+    "time": 1475,
+    "timeDay": 760,
     "timeWeek": 823,
-    "timeMonth": 1602,
-    "timeYear": 1476,
+    "timeMonth": 1598,
+    "timeYear": 1475,
     "dailyMinutesDown": {
       "2026-03-27": 25,
       "2026-03-28": 26,
@@ -269,7 +269,7 @@
       "2026-11-17": 4,
       "2026-12-06": 5,
       "2026-12-23": 179,
-      "2026-12-24": 1
+      "2026-12-24": 5
     }
   },
   {
