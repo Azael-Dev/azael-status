@@ -224,17 +224,17 @@
     "url": "https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.53%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.53%",
-    "time": 1485,
-    "timeDay": 1301,
-    "timeWeek": 1130,
-    "timeMonth": 1503,
-    "timeYear": 1485,
+    "time": 1486,
+    "timeDay": 1429,
+    "timeWeek": 1196,
+    "timeMonth": 1507,
+    "timeYear": 1486,
     "dailyMinutesDown": {
       "2026-03-27": 19,
       "2026-03-28": 27,
@@ -242,7 +242,8 @@
       "2026-04-09": 965,
       "2026-04-08": 1145,
       "2026-06-18": 132,
-      "2026-11-17": 10
+      "2026-11-17": 10,
+      "2026-12-25": 1
     }
   },
   {
@@ -252,12 +253,12 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "98.18%",
-    "uptimeMonth": "99.57%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.23%",
+    "uptimeMonth": "99.58%",
     "uptimeYear": "99.92%",
     "time": 1473,
-    "timeDay": 1213,
+    "timeDay": 1176,
     "timeWeek": 981,
     "timeMonth": 1588,
     "timeYear": 1473,
@@ -268,8 +269,7 @@
       "2026-06-18": 131,
       "2026-11-17": 4,
       "2026-12-06": 5,
-      "2026-12-23": 179,
-      "2026-12-25": 5
+      "2026-12-23": 179
     }
   },
   {
@@ -277,17 +277,17 @@
     "url": "https://api.azael.dev/$UPPTIME_BANDB_REPORT_API_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/ban-report.png",
     "slug": "ban-db-report-api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.10%",
-    "uptimeMonth": "99.41%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "98.09%",
+    "uptimeMonth": "99.40%",
     "uptimeYear": "99.80%",
-    "time": 1046,
-    "timeDay": 1331,
-    "timeWeek": 821,
-    "timeMonth": 1341,
-    "timeYear": 1046,
+    "time": 1047,
+    "timeDay": 1403,
+    "timeWeek": 880,
+    "timeMonth": 1343,
+    "timeYear": 1047,
     "dailyMinutesDown": {
       "2026-02-04": 20,
       "2026-03-28": 73,
@@ -302,7 +302,8 @@
       "2026-11-17": 4,
       "2026-11-30": 69,
       "2026-12-24": 13,
-      "2026-12-23": 179
+      "2026-12-23": 179,
+      "2026-12-25": 1
     }
   },
   {
