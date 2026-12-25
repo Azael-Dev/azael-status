@@ -224,16 +224,16 @@
     "url": "https://api.azael.dev/$UPPTIME_API_PING_ENDPOINT",
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.53%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.53%",
     "time": 1486,
-    "timeDay": 1546,
-    "timeWeek": 1099,
-    "timeMonth": 1511,
+    "timeDay": 1311,
+    "timeWeek": 1080,
+    "timeMonth": 1508,
     "timeYear": 1486,
     "dailyMinutesDown": {
       "2026-03-27": 19,
@@ -243,7 +243,7 @@
       "2026-04-08": 1145,
       "2026-06-18": 132,
       "2026-11-17": 10,
-      "2026-12-25": 1
+      "2026-12-25": 4
     }
   },
   {
@@ -381,7 +381,7 @@
     "uptime": "88.93%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.51%",
+    "uptimeMonth": "99.52%",
     "uptimeYear": "88.93%",
     "time": 243,
     "timeDay": 69,
