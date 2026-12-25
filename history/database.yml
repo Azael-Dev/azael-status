@@ -1,7 +1,7 @@
 url: https://api.azael.dev/$UPPTIME_DATABASE_HEALTH_ENDPOINT
-status: degraded
+status: up
 code: 200
-responseTime: 7975
-lastUpdated: 2026-12-25T10:42:12.397Z
+responseTime: 1408
+lastUpdated: 2026-12-25T10:45:22.560Z
 startTime: 2026-01-19T23:53:58.131Z
 generator: Upptime <https://github.com/upptime/upptime>
