@@ -225,13 +225,13 @@
     "icon": "https://status.azael.dev/images/icons/api.png",
     "slug": "base-api",
     "status": "up",
-    "uptime": "99.53%",
+    "uptime": "99.54%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.53%",
+    "uptimeYear": "99.54%",
     "time": 1477,
-    "timeDay": 892,
+    "timeDay": 266,
     "timeWeek": 1178,
     "timeMonth": 1382,
     "timeYear": 1477,
@@ -252,14 +252,14 @@
     "slug": "script-license-api",
     "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "99.69%",
-    "uptimeWeek": "98.18%",
-    "uptimeMonth": "99.57%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.23%",
+    "uptimeMonth": "99.58%",
     "uptimeYear": "99.92%",
     "time": 1470,
     "timeDay": 1578,
     "timeWeek": 1219,
-    "timeMonth": 1569,
+    "timeMonth": 1570,
     "timeYear": 1470,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -268,8 +268,7 @@
       "2026-06-18": 131,
       "2026-11-17": 4,
       "2026-12-06": 5,
-      "2026-12-23": 179,
-      "2026-12-29": 4
+      "2026-12-23": 179
     }
   },
   {
@@ -356,10 +355,10 @@
     "url": "$UPPTIME_BOT_SERVER_IP",
     "icon": "https://status.azael.dev/images/icons/discord.png",
     "slug": "discord-bot",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 142,
@@ -369,7 +368,8 @@
     "timeYear": 142,
     "dailyMinutesDown": {
       "2026-05-05": 20,
-      "2026-06-23": 27
+      "2026-06-23": 27,
+      "2026-12-29": 1
     }
   },
   {
@@ -378,11 +378,11 @@
     "icon": "https://status.azael.dev/images/icons/cloudflare.png",
     "slug": "cloudflare-status",
     "status": "up",
-    "uptime": "89.07%",
+    "uptime": "89.09%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "89.07%",
+    "uptimeYear": "89.09%",
     "time": 242,
     "timeDay": 181,
     "timeWeek": 148,
