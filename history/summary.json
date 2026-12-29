@@ -355,21 +355,21 @@
     "url": "$UPPTIME_BOT_SERVER_IP",
     "icon": "https://status.azael.dev/images/icons/discord.png",
     "slug": "discord-bot",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.70%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.99%",
     "time": 142,
-    "timeDay": 133,
-    "timeWeek": 122,
-    "timeMonth": 115,
+    "timeDay": 110,
+    "timeWeek": 118,
+    "timeMonth": 114,
     "timeYear": 142,
     "dailyMinutesDown": {
       "2026-05-05": 20,
       "2026-06-23": 27,
-      "2026-12-29": 1
+      "2026-12-29": 19
     }
   },
   {
